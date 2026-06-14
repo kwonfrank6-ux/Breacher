@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Unreal Engine (if applicable)
+Intermediate/
+Saved/
+DerivedDataCache/
+Binaries/
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Node modules (if any)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
