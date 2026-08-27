@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sports LevelUp — Comic Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Gaegu:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="lang-both">
+
+<div class="desk">
+
+  <!-- ── left rail: screen index ─────────────────────────── -->
+  <aside class="rail" id="rail">
+    <div class="rail-brand">
+      <span class="rail-logo">SPORTS<em>LEVELUP</em></span>
+      <span class="rail-sub">comic prototype · 스포츠 레벨업</span>
+    </div>
+    <nav class="rail-nav" id="railNav"></nav>
+  </aside>
+
+  <!-- ── stage: the phone ────────────────────────────────── -->
+  <main class="stage">
+    <div class="stage-halftone" aria-hidden="true"></div>
+
+    <div class="stage-inner">
+      <div class="crumb" id="crumb"></div>
+
+      <div class="phone" id="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-btn phone-btn-a"></div>
+        <div class="phone-btn phone-btn-b"></div>
+        <div class="phone-btn phone-btn-c"></div>
+        <div class="phone-screen">
+          <div class="statusbar">
+            <span>9:41</span>
+            <span class="statusbar-right"><span>▮▮▮</span><span>◗</span><span class="batt">82</span></span>
+          </div>
+          <div class="view" id="view"></div>
+          <div class="navbar" id="navbar"></div>
+        </div>
+      </div>
+
+      <div class="stage-hint">
+        <kbd>←</kbd><kbd>→</kbd> step through screens · click anything with a
+        <span class="hint-dot"></span> to interact
+      </div>
+    </div>
+
+    <!-- burst overlay for level-ups / claims -->
+    <div class="burst" id="burst" hidden>
+      <div class="burst-star"><span id="burstText">LEVEL UP!</span></div>
+    </div>
+  </main>
+
+  <!-- ── right rail: controls ────────────────────────────── -->
+  <aside class="ctrl">
+    <div class="ctrl-card">
+      <div class="ctrl-head">Controls <span>✎</span></div>
+
+      <div class="ctrl-row">
+        <label>Language / 언어</label>
+        <div class="seg" id="segLang">
+          <button data-v="en">EN</button>
+          <button data-v="ko">한</button>
+          <button data-v="both" class="on">Both</button>
+        </div>
+      </div>
+
+      <div class="ctrl-row">
+        <label>Accent / 강조색</label>
+        <div class="swatches" id="swatches"></div>
+      </div>
+
+      <div class="ctrl-row">
+        <label>Annotations / 주석</label>
+        <div class="seg" id="segAnno">
+          <button data-v="on">Show</button>
+          <button data-v="off" class="on">Hide</button>
+        </div>
+      </div>
+
+      <div class="ctrl-row">
+        <label>Comic FX / 효과</label>
+        <div class="seg" id="segFx">
+          <button data-v="on" class="on">On</button>
+          <button data-v="off">Off</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ctrl-card">
+      <div class="ctrl-head">Player <span>🎮</span></div>
+      <div class="hud">
+        <div class="hud-row"><span>Level</span><b id="hudLv">4</b></div>
+        <div class="hud-row"><span>XP</span><b id="hudXp">7,421</b></div>
+        <div class="hud-bar"><i id="hudBar"></i></div>
+        <div class="hud-row"><span>Points</span><b id="hudP">1,000 P</b></div>
+        <div class="hud-row"><span>Streak</span><b id="hudStreak">7 🔥</b></div>
+      </div>
+      <button class="ctrl-reset" id="btnReset">Reset progress</button>
+    </div>
+
+    <div class="ctrl-card ctrl-note">
+      <div class="ctrl-head">Flow <span>↦</span></div>
+      <p id="flowNote">Pick a screen on the left, or follow the buttons inside the phone — the prototype is wired end-to-end.</p>
+    </div>
+  </aside>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
